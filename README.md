@@ -1,5 +1,11 @@
-## Hi there 👋
+## Kashew
+<img width="500" height="500" alt="Me-pt2-ascii" src="https://github.com/user-attachments/assets/5dc447cb-e22d-4dcc-ae16-d34bc1f2ad2a" /> 
 
+- Electronics enthusiast based in India.
+- Currently in my pre-final year of college. Degree in Electronics and Communication Engineering.
+- Interested in RF and communication engineering
+- contact me: kashewbird@proton.me
+  
 <!--
 **Cashew1108/Cashew1108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
