@@ -1,12 +1,20 @@
-## Kashew
-<img width="500" height="500" alt="Me-pt2-ascii" src="https://github.com/user-attachments/assets/5dc447cb-e22d-4dcc-ae16-d34bc1f2ad2a" /> 
+<table>
+  <tr>
+    <td width="40%">
+      <img src="https://github.com/user-attachments/assets/5dc447cb-e22d-4dcc-ae16-d34bc1f2ad2a" width="100%">
+    </td>
+    <td width="60%" valign="middle">
+      <h2>Hey, I'm Kashew!</h2>
+      
+      - Electronics enthusiast based in India.
+      - Currently in my pre-final year of college. 
+      - Degree in Electronics and Communication Engineering.
+      - Interested in RF and communication engineering
+      - contact me: kashewbird@proton.me
+      
+  </tr>
+</table>
 
-***
-### About me:
-- Electronics enthusiast based in India.
-- Currently in my pre-final year of college. Degree in Electronics and Communication Engineering.
-- Interested in RF and communication engineering
-- contact me: kashewbird@proton.me
 ***
 ### My skills:
 1. Analog Electronics and Circuit Design
@@ -21,7 +29,7 @@
 10. Matlab programming and design of communication systems and filters using Matlab.
 ***
 ### Interests:
-Communication, RF engineering is fascinating to me. It's almost like magic. So I want to work and learn whatever the opportunity that I can get with radars, antennas, etc. anything related to communication domains sparks my mind, always interested to learn. 
+Communication, RF engineering is fascinating to me. It's almost like magic. So I want to work and learn whatever opportunities I can get with radars, antennas, etc. anything related to communication domains sparks my mind, always interested to learn. 
 ***
 ### Beliefs:
 I personally prefer learning through experimentation rather than relying on AI.
@@ -40,3 +48,11 @@ are what I consider real learning.
 8. Prevention of excess Carbon Monoxide, smoke and other harmful gases using gas sensors and an ESP32 to monitor the values via Blynk IOT.
 ***
 ### Note: Some of my projects are not publicly available on GitHub. This is due to ongoing publication processes, academic collaborations, or intellectual property considerations.
+***
+### Upcoming projects / ideas: 
+1. Long text messaging without use of cellular or WiFi over long distances using LoRa.
+2. A bluetooth hub which connects to 5 devices, a parent (sound emitting device) and 4 children (play audio at the same time).
+3. Adding cellular functionality to devices which normally do NOT support cellular. (Min. progress : To atleast use cellular data, if calls are not possible)
+4. A custom cyberdeck using old mobile phone, to monitor and increase my productivity and store notes.
+***
+
