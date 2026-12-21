@@ -10,7 +10,7 @@
       - Currently in my pre-final year of college. 
       - Degree in Electronics and Communication Engineering.
       - Interested in RF and communication engineering
-      - contact me: kashewbird@proton.me
+      - contact me: dttkvsrikar@gmail.com
       
   </tr>
 </table>
