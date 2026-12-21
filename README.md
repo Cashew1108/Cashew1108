@@ -49,7 +49,7 @@ are what I consider real learning.
 ### Note: Some of my projects are not publicly available on GitHub. This is due to ongoing publication processes, academic collaborations, or intellectual property considerations.
 ***
 ### Upcoming projects / ideas: 
-1. Long text messaging without use of cellular or WiFi over long distances using LoRa.
+1. Long range text messaging without use of cellular or WiFi over long distances using LoRa.
 2. A bluetooth hub which connects to 5 devices, a parent (sound emitting device) and 4 children (play audio at the same time).
 3. Adding cellular functionality to devices which normally do NOT support cellular. (Min. progress : To atleast use cellular data, if calls are not possible)
 4. A custom cyberdeck using old mobile phone, to monitor and increase my productivity and store notes.
