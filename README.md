@@ -4,7 +4,7 @@
       <img src="https://github.com/user-attachments/assets/5dc447cb-e22d-4dcc-ae16-d34bc1f2ad2a" width="100%">
     </td>
     <td width="60%" valign="middle">
-      <h2>Hey, I'm Kashew!</h2>
+    <h2><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=21&duration=1&pause=750&delay=750&center=true&vCenter=true&width=435&lines=Hey+There!+I+am+Kashew" alt="Typing SVG" /></a></h2>
       
       - Electronics enthusiast based in India.
       - Currently in my pre-final year of college. 
@@ -15,7 +15,6 @@
   </tr>
 </table>
 
-***
 ### My skills:
 1. Analog Electronics and Circuit Design
 2. Digital Electronics and Logic Design
