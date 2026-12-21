@@ -54,4 +54,12 @@ are what I consider real learning.
 3. Adding cellular functionality to devices which normally do NOT support cellular. (Min. progress : To atleast use cellular data, if calls are not possible)
 4. A custom cyberdeck using old mobile phone, to monitor and increase my productivity and store notes.
 ***
-
+### About myself:
+- I speak English, Telugu and Hindi. I can write their respective scripts too.
+- My hobbies are tinkering broken electronic devices and trying to fix them, and playing video games.
+- I use Ubuntu as my OS. Windows is lying somewhere in my SSD, for university purposes.
+- I believe in free software and open source software. I believe a community of people can contribute to the software they use and increase it's development speed rather than being a closed off software. Thankfully because of a certain github repo, this is changing.
+- I am NOT against AI but they way the big corp are pushing it is the problem. I also think it is ironic for me to type this in a Microsoft owned website.
+- I consider myself a pretty serious person and don't goof around, except when I am at my home. I suppose that's a plus for someone who's gonna work with me.
+***
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&letterSpacing=&duration=1&pause=750&delay=750&background=FF000000&center=true&width=435&separator=%3C&lines=Stay+creative+;%29+and+enjoy+life" alt="Typing SVG" /></a>
