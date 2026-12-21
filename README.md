@@ -9,7 +9,6 @@
 - contact me: kashewbird@proton.me
 ***
 ### My skills:
-### My skills:
 1. Analog Electronics and Circuit Design
 2. Digital Electronics and Logic Design
 3. Embedded Systems Development
@@ -19,17 +18,25 @@
 7. RF and Microwave Circuit Design
 8. Electromagnetic Simulation and Analysis
 9. Communication Systems Engineering
-<!--
-**Cashew1108/Cashew1108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+10. Matlab programming and design of communication systems and filters using Matlab.
+***
+### Interests:
+Communication, RF engineering is fascinating to me. It's almost like magic. So I want to work and learn whatever the opportunity that I can get with radars, antennas, etc. anything related to communication domains sparks my mind, always interested to learn. 
+***
+### Beliefs:
+I personally prefer learning through experimentation rather than relying on AI.
+Reading blog posts, tinkering, and figuring out why an experiment doesn't work
+are what I consider real learning.
+[This website](https://justfuckingcode.com) explains this much better I suppose :)
+***
+### My work:
+1. Macropad using a arduino pro micro and using the HID interfacing, while using a 4x3 keypad and a rotary encoder to control my laptop      _<--[Did not document in github]_
+2. A timer tracker to track my work and productive time in hours using an arduino pro micro and an OLED. [Check it out here](https://github.com/Cashew1108/Timer-Tracker)
+3. Design of an adaptive sampling system using matlab
+4. Design of a logarithmic barrel shifter that uses only 1 right shfit to perform: left shift, right shift, right rotator, left rotator in cadence virtuoso
+5. Accident prevention and emergency response system using ESP32, GSM, GPS, accelerometer modules, to notify emergency contacts or the police along with the location if an accident happens.
+6. Design of a dual frequency Wilkinson power divider which works at 2.4GHz and 5.8Ghz with minimal S11.
+7. Monitoring of pulse oxygen and heartbeat, and if any abnormalities in the readings are detected, an ESP32 sends a telegram message to emergency contacts. Furthermore, an emergency button on the wearable gadget is also available and pressing that can also trigger the telegram message.
+8. Prevention of excess Carbon Monoxide, smoke and other harmful gases using gas sensors and an ESP32 to monitor the values via Blynk IOT.
+***
+### Note: Some of my projects are not publicly available on GitHub. This is due to ongoing publication processes, academic collaborations, or intellectual property considerations.
