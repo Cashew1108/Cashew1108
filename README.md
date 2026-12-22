@@ -52,14 +52,18 @@ are what I consider real learning.
 1. Long range text messaging without use of cellular or WiFi over long distances using LoRa.
 2. A bluetooth hub which connects to 5 devices, a parent (sound emitting device) and 4 children (play audio at the same time).
 3. Adding cellular functionality to devices which normally do NOT support cellular. (Min. progress : To atleast use cellular data, if calls are not possible)
-4. A custom cyberdeck using old mobile phone, to monitor and increase my productivity and store notes.
+4. A custom cyberdeck using old mobile phone, to monitor and increase my productivity and store notes. AI bros won't let me buy a raspberry pi for cheap that's why.
+5. Building a custom 3D printer from scratch.
+6. Building a clay 3D printer from scratch.
+7. A huge LED matrix to display various different things. But I do need a beefy power supply tho. 
 ***
 ### About myself:
 - I speak English, Telugu and Hindi. I can write their respective scripts too.
 - My hobbies are tinkering broken electronic devices and trying to fix them, and playing video games.
 - I use Ubuntu as my OS. Windows is lying somewhere in my SSD, for university purposes.
 - I believe in free software and open source software. I believe a community of people can contribute to the software they use and increase it's development speed rather than being a closed off software. Thankfully because of a certain github repo, this is changing.
-- I am NOT against AI but they way the big corp are pushing it is the problem. I also think it is ironic for me to type this in a Microsoft owned website.
+- I am NOT against AI but they way the big corp are pushing it is the problem. Also ironic for me to type this in a Microsoft owned website.
 - I take my work seriously, although I'm considerably less serious outside of it. I suppose that's a plus for someone who's gonna work with me.
+- [Check out my wallpaper archive while you're at it :D](https://github.com/Cashew1108/Wallpaper-archive)
 ***
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&letterSpacing=&duration=1&pause=750&delay=750&background=FF000000&center=true&width=435&separator=%3C&lines=Stay+creative+;%29+and+enjoy+life" alt="Typing SVG" /></a>
