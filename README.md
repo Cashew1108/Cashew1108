@@ -61,7 +61,7 @@ are what I consider real learning.
 - I speak English, Telugu and Hindi. I can write their respective scripts too.
 - My hobbies are tinkering broken electronic devices and trying to fix them, and playing video games.
 - I use Ubuntu as my OS. Windows is lying somewhere in my SSD, for university purposes.
-- I believe in free software and open source software. I believe a community of people can contribute to the software they use and increase it's development speed rather than being a closed off software. Thankfully because of a certain github repo, this is changing.
+- I believe in free software and open source software. I believe a community of people can contribute to the software they use and increase it's development speed rather than being a closed off software. Thankfully because of a [certain github repo](https://github.com/morluto/rea), this might change.
 - I am NOT against AI but they way the big corp are pushing it is the problem. Also ironic for me to type this in a Microsoft owned website.
 - I take my work seriously, although I'm considerably less serious outside of it. I suppose that's a plus for someone who's gonna work with me.
 - [Check out my wallpaper archive while you're at it :D](https://github.com/Cashew1108/Wallpaper-archive)
